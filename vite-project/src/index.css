@@ -1,0 +1,23 @@
+:root {
+  --navbar-height: 5rem; /* Ajusta según la altura real de tu navbar */
+  --footer-height: 4rem; /* Ajusta según la altura real de tu footer */
+}
+
+/* El resto de tu CSS para body, #root, etc. */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}

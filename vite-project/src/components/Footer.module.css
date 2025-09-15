@@ -1,0 +1,13 @@
+.footerContainer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  width: 100%;
+  margin-top: auto; /* Esto es clave para que se pegue al final de la página */
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
